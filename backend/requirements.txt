@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+google-cloud-aiplatform
+google-cloud-firestore
+requests
+python-dotenv
+vertexai
+google-api-python-client
+google-adk
+
+

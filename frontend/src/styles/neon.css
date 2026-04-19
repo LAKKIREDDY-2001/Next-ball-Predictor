@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #000;
+  font-family: 'Orbitron', sans-serif;
+  overflow-x: hidden;
+}
+.app-container {
+  min-height: 100vh;
+  background: radial-gradient(ellipse at top, #0a0a1a 0%, #000000 70%);
+  position: relative;
+  overflow: hidden;
+}
+.content-wrapper {
+  position: relative;
+  z-index: 1;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 16px;
+}
+.neon-title {
+  font-size: 1.8rem;
+  font-weight: 900;
+  text-align: center;
+  color: #00ff80;
+  text-shadow: 0 0 10px #00ff80, 0 0 20px #00ff80, 0 0 40px #00ff80;
+  letter-spacing: 4px;
+  padding: 20px 0 4px;
+}
+.match-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.match-btn {
+  background: rgba(0,255,128,0.1);
+  border: 1px solid #00ff80;
+  color: #00ff80;
+  padding: 12px;
+  border-radius: 8px;
+  font-family: 'Share Tech Mono', monospace;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.match-btn:hover {
+  background: rgba(0,255,128,0.2);
+  box-shadow: 0 0 20px #00ff80;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+@keyframes ballGlowPulse {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.05); opacity: 1; }
+}
+@keyframes rippleExpand {
+  0% { transform: scale(0.5); opacity: 1; }
+  100% { transform: scale(2); opacity: 0; }
+}
